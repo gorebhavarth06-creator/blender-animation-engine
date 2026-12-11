@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "schema_version": "1.0.0",
+  "project_id": "example_kinetic_night_001",
+  "title": "Untitled Lyric Animation",
+  "style_profile": "kinetic_night",
+  "supported_styles": [
+    "kinetic_night",
+    "retro_dither"
+  ],
+  "canvas": {
+    "aspect_ratio": "16:9",
+    "output_width": 1920,
+    "output_height": 1080,
+    "fps": 24,
+    "frame_stepping": 1
+  },
+  "paths": {
+    "audio_file": "audio/track.mp3",
+    "song_lyrics": "config/song_lyrics.json",
+    "storyboard": "config/storyboard_shots.json",
+    "assets_manifest": "config/asset_specs.json",
+    "animation_instructions": "config/animation_instructions.json",
+    "render_settings": "config/render_settings.json",
+    "blender_project": "projects/scene_main.blend",
+    "render_output_dir": "renders/",
+    "final_export": "renders/final_output.mp4"
+  },
+  "tools": {
+    "blender_required": true,
+    "davinci_resolve_optional": true,
+    "ffmpeg_required": true
+  }
+}

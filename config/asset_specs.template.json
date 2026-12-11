@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "schema_version": "1.1.0",
+  "project_id": "example_kinetic_night_001",
+  "style_profile": "kinetic_night",
+  "assets": [
+    {
+      "asset_id": "CHAR_RED_SILHOUETTE",
+      "category": "character",
+      "style_profile": "kinetic_night",
+      "source_type": "transparent_png",
+      "file_path": "assets/characters/char_red_silhouette.png",
+      "pose_sheet_path": "assets/characters/char_red_pose_sheet.png",
+      "dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "has_alpha": true,
+      "layers": [
+        "base_fill",
+        "scribble_hatch"
+      ],
+      "poses": {
+        "POSE_IDLE_BACK": {
+          "file_path": "assets/characters/char_red_idle_back.png",
+          "gp_layer": "pose_idle_back",
+          "gp_frame_index": 1,
+          "notes": "Upper-body silhouette seen from behind."
+        },
+        "POSE_TURN_SLIGHT": {
+          "file_path": "assets/characters/char_red_turn_slight.png",
+          "gp_layer": "pose_turn_slight",
+          "gp_frame_index": 2,
+          "notes": "Subtle head tilt away from center."
+        }
+      },
+      "expressions": {
+        "EXP_NEUTRAL": {
+          "file_path": "assets/characters/char_red_exp_neutral.png",
+          "gp_layer": "exp_neutral",
+          "notes": "Silhouette-only neutral posture (no facial detail in Kinetic Night)."
+        }
+      },
+      "palette": [
+        "#D93829",
+        "#1A0808"
+      ],
+      "notes": "Rough crayon/scribble upper-body silhouette seen from behind."
+    },
+    {
+      "asset_id": "BG_NIGHT_SKY_01",
+      "category": "background",
+      "style_profile": "kinetic_night",
+      "source_type": "transparent_png",
+      "file_path": "assets/backgrounds/night_sky_pan.png",
+      "dimensions": {
+        "width": 1920,
+        "height": 3240
+      },
+      "has_alpha": false,
+      "layers": [
+        "sky_gradient",
+        "starfield",
+        "distant_hills"
+      ],
+      "palette": [
+        "#05060D",
+        "#1A1B3A",
+        "#FFFFFF"
+      ],
+      "notes": "Tall pan-ready night sky with sparse stars and horizon hills."
+    }
+  ]
+}

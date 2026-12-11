@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "schema_version": "1.1.0",
+  "project_id": "example_kinetic_night_001",
+  "active_style_profile": "kinetic_night",
+  "presets": {
+    "kinetic_night": {
+      "render_engine": "BLENDER_EEVEE",
+      "internal_width": 1920,
+      "internal_height": 1080,
+      "output_width": 1920,
+      "output_height": 1080,
+      "fps": 24,
+      "filter_size": 1.5,
+      "color_management": {
+        "view_transform": "Standard",
+        "look": "None"
+      },
+      "compositor": {
+        "glare_bloom": {
+          "enabled": true,
+          "type": "FOG_GLOW",
+          "threshold": 0.85,
+          "mix": -0.3,
+          "size": 7
+        },
+        "chromatic_aberration": {
+          "enabled": true,
+          "dispersion": 0.008
+        },
+        "film_grain": {
+          "enabled": true,
+          "strength": 0.04
+        },
+        "ordered_dither": {
+          "enabled": false
+        }
+      }
+    },
+    "retro_dither": {
+      "render_engine": "BLENDER_EEVEE",
+      "internal_width": 512,
+      "internal_height": 342,
+      "output_width": 1920,
+      "output_height": 1080,
+      "upscale_filter": "NEAREST",
+      "fps": 12,
+      "filter_size": 0.0,
+      "color_management": {
+        "view_transform": "Standard",
+        "look": "None"
+      },
+      "compositor": {
+        "glare_bloom": {
+          "enabled": false
+        },
+        "chromatic_aberration": {
+          "enabled": false
+        },
+        "film_grain": {
+          "enabled": false
+        },
+        "ordered_dither": {
+          "enabled": true,
+          "matrix": "BAYER_4X4",
+          "palette": [
+            "#000000",
+            "#FFF8E7",
+            "#C93B2B",
+            "#4A78B8",
+            "#F2A6C2",
+            "#E8D27A",
+            "#7D8C45"
+          ]
+        },
+        "ui_frame_overlay": "assets/textures/retro_ui_frame.png"
+      }
+    }
+  },
+  "export": {
+    "container": "MPEG4",
+    "video_codec": "H264",
+    "audio_codec": "AAC",
+    "audio_bitrate_kbps": 192,
+    "pixel_format": "yuv420p"
+  }
+}

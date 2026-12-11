@@ -1,0 +1,103 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "schema_version": "1.1.0",
+  "project_id": "example_kinetic_night_001",
+  "style_profile": "kinetic_night",
+  "blender_version_target": "5.3.1",
+  "scene_settings": {
+    "fps": 24,
+    "frame_start": 1,
+    "frame_end": 360,
+    "camera_type": "ORTHO",
+    "ortho_scale": 10.0
+  },
+  "shots": [
+    {
+      "shot_id": "SHOT_001",
+      "start_frame": 1,
+      "end_frame": 60,
+      "layers": [
+        {
+          "asset_id": "BG_NIGHT_SKY_01",
+          "z_depth": -5.0,
+          "import_mode": "image_plane"
+        },
+        {
+          "asset_id": "CHAR_RED_SILHOUETTE",
+          "z_depth": 0.0,
+          "import_mode": "image_plane_or_gp",
+          "boil": {
+            "enabled": true,
+            "modifier": "GREASE_PENCIL_NOISE",
+            "step": 2,
+            "factor": 0.015,
+            "factor_thickness": 0.1,
+            "use_random": true
+          }
+        }
+      ],
+      "pose_swaps": [
+        {
+          "character_id": "CHAR_RED_SILHOUETTE",
+          "frame": 1,
+          "pose_id": "POSE_IDLE_BACK",
+          "expression_id": "EXP_NEUTRAL",
+          "interpolation": "CONSTANT"
+        },
+        {
+          "character_id": "CHAR_RED_SILHOUETTE",
+          "frame": 37,
+          "pose_id": "POSE_TURN_SLIGHT",
+          "expression_id": "EXP_NEUTRAL",
+          "interpolation": "CONSTANT"
+        }
+      ],
+      "camera_keyframes": [
+        {
+          "frame": 1,
+          "location": [0.0, 0.0, 10.0],
+          "interpolation": "BEZIER"
+        },
+        {
+          "frame": 60,
+          "location": [0.0, 2.8, 10.0],
+          "interpolation": "BEZIER"
+        }
+      ],
+      "typography_animations": [
+        {
+          "lyric_id": "L001",
+          "text": "EXAMPLE OPENING LYRIC LINE",
+          "font_asset": "assets/typography/distressed_sans.ttf",
+          "start_frame": 28,
+          "end_frame": 60,
+          "interpolation": "BEZIER",
+          "transforms": [
+            {
+              "frame": 28,
+              "position": [-1.2, 2.2],
+              "scale": 0.95,
+              "opacity": 0.0
+            },
+            {
+              "frame": 36,
+              "position": [0.0, 2.5],
+              "scale": 1.0,
+              "opacity": 1.0
+            }
+          ]
+        }
+      ],
+      "grease_pencil_actions": [
+        {
+          "target": "PROP_CRESCENT_MOON",
+          "modifier": "GREASE_PENCIL_BUILD",
+          "mode": "SEQUENTIAL",
+          "frame_start": 40,
+          "length": 18,
+          "use_restrict_frame_range": true
+        }
+      ]
+    }
+  ]
+}

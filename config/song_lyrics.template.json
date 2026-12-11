@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "schema_version": "1.0.0",
+  "project_id": "example_kinetic_night_001",
+  "track": {
+    "title": "Song Title",
+    "artist": "Artist Name",
+    "audio_file": "audio/track.mp3",
+    "duration_seconds": 15.0,
+    "bpm": 120.0,
+    "time_signature": "4/4"
+  },
+  "beat_markers": [
+    {
+      "time": 0.0,
+      "type": "downbeat",
+      "intensity": 0.7
+    },
+    {
+      "time": 2.0,
+      "type": "vocal_entry",
+      "intensity": 0.9
+    }
+  ],
+  "lyrics": [
+    {
+      "lyric_id": "L001",
+      "start_time": 0.0,
+      "end_time": 2.5,
+      "text": "Example opening lyric line",
+      "emotion": "melancholic",
+      "energy": 0.4,
+      "emphasis_words": [
+        {
+          "word": "opening",
+          "time": 0.85
+        }
+      ]
+    }
+  ]
+}

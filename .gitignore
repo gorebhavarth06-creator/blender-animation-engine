@@ -1,0 +1,50 @@
+# ==============================================================================
+# Autonomous 2D Blender Animation Engine — GitHub .gitignore
+# Excludes all original artwork, Nano Banana sheets, audio, renders, & projects.
+# ==============================================================================
+
+# --- Original Artwork, References, Audio & Renders ---
+assets/
+references/
+audio/
+OUTPUT/
+renders/
+projects/
+_backups/
+
+# --- Catch-all Media, Blender & Contact Sheet Safety Rules ---
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.psd
+*.kra
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.wav
+*.mp3
+*.flac
+*.aac
+*.blend
+*.blend1
+*.blend2
+
+# --- Python & OS Artifacts ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+
+# --- Credentials & Local Secrets ---
+.env
+.env.*
+*credentials*
+*secret*
+*.pem
+*.key

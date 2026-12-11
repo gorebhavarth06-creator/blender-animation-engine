@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "schema_version": "1.1.0",
+  "project_id": "example_kinetic_night_001",
+  "style_profile": "kinetic_night",
+  "fps": 24,
+  "shots": [
+    {
+      "shot_id": "SHOT_001",
+      "order": 1,
+      "start_time": 0.0,
+      "end_time": 2.5,
+      "start_frame": 1,
+      "end_frame": 60,
+      "lyric_ids": [
+        "L001"
+      ],
+      "mood": "melancholic",
+      "visual_metaphor": "Two contrasting scribbled silhouettes under a starry sky with a splitting heart.",
+      "camera": {
+        "movement": "pan_up",
+        "easing": "BEZIER",
+        "description": "Slow upward tilt from characters into open night sky."
+      },
+      "transitions": {
+        "in": "cut",
+        "out": "pan_reveal"
+      },
+      "animation_mode": "smooth",
+      "boil_cadence_frames": 2,
+      "required_assets": [
+        "BG_NIGHT_SKY_01",
+        "CHAR_RED_SILHOUETTE",
+        "CHAR_BLUE_SILHOUETTE",
+        "PROP_PINK_HEART"
+      ],
+      "character_states": [
+        {
+          "character_id": "CHAR_RED_SILHOUETTE",
+          "pose_id": "POSE_IDLE_BACK",
+          "expression_id": "EXP_NEUTRAL",
+          "start_frame": 1,
+          "end_frame": 36
+        },
+        {
+          "character_id": "CHAR_RED_SILHOUETTE",
+          "pose_id": "POSE_TURN_SLIGHT",
+          "expression_id": "EXP_NEUTRAL",
+          "start_frame": 37,
+          "end_frame": 60
+        }
+      ],
+      "typography_cue": {
+        "enabled": true,
+        "text": "EXAMPLE OPENING LYRIC LINE",
+        "style": "distressed_sans_kinetic",
+        "entry_time": 1.2
+      }
+    }
+  ]
+}
